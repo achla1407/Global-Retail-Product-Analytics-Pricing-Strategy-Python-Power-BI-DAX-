@@ -203,4 +203,3 @@ B.Tech Biotechnology | Data Analytics & Machine Learning
 
 
 
-These names are cleaner, keyword-rich, and more likely to catch the attention of recruiters reviewing GitHub profiles for Product Analyst roles.
